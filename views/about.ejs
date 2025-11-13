@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>À propos - Task Manager</title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="/">Accueil</a></li>
+            <li><a href="/tasks">Tâches</a></li>
+            <li><a href="/about">À propos</a></li>
+            <li><a href="/contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+        <h1>À propos</h1>
+        <div class="about-content">
+            <p>
+                Cette application de gestion de tâches a été développée dans le cadre du TP6 : 
+                <strong>Node.js et Express.js pour le backend</strong>.
+            </p>
+            <p>
+                Cette application démontre l'utilisation de :
+            </p>
+            <ul>
+                <li>Express.js pour la création d'un serveur web</li>
+                <li>EJS (Embedded JavaScript) pour le rendu de vues côté serveur</li>
+                <li>API REST pour la gestion des tâches</li>
+                <li>Validation des données côté serveur</li>
+                <li>JavaScript moderne (fetch API) pour les interactions côté client</li>
+            </ul>
+            <p>
+                Développé par <strong><%= developerName %></strong>.
+            </p>
+        </div>
+    </main>
+</body>
+</html>
+
